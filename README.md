@@ -33,10 +33,9 @@ Proyek ini dibuat untuk mempraktikkan pembuatan website sederhana sekaligus memp
 
 ## Cara Menjalankan
 
-1. Download atau clone repository.
-2. Buka folder proyek menggunakan Visual Studio Code.
-3. Buka file `index.html`.
-4. Jalankan menggunakan Live Server atau browser.
+1. Buka folder proyek.
+2. Buka file index.html.
+3. Jalankan menggunakan browser.
 
 ## Lisensi
 
