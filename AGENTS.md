@@ -51,3 +51,11 @@ Buka file index.html melalui browser.
 - Periksa git diff sebelum melakukan commit.
 - Gabungkan branch setelah perubahan diperiksa.
 - Pastikan repository dalam kondisi bersih setelah pekerjaan selesai.
+
+## Keamanan dan File Rahasia
+
+- Jangan membaca atau menampilkan isi file `.env`.
+- Jangan mengubah atau menghapus file `.env` tanpa izin.
+- Jangan memasukkan file `.env` ke dalam commit Git.
+- Jangan mengunggah nilai rahasia ke repository.
+- Gunakan `.env.` untuk memberikan contoh konfigurasi.

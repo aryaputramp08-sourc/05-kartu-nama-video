@@ -64,8 +64,73 @@
             margin-bottom: 20px;
         }
 
+        .projects {
+            border-top: 1px solid #e2e8f0;
+            margin-top: 18px;
+            padding-top: 18px;
+            text-align: left;
+        }
 
+        .projects h2 {
+            font-size: 18px;
+            color: #1e293b;
+            text-align: center;
+            margin-bottom: 14px;
+        }
 
+        .project-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .project-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 14px;
+        }
+
+        .project-card h3 {
+            font-size: 15px;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+
+        .project-desc {
+            font-size: 13px;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .project-tech {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 12px;
+        }
+
+        .tech-tag {
+            background: #e0e7ff;
+            color: #1d4ed8;
+            padding: 3px 8px;
+            border-radius: 999px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 400px) {
+            body {
+                padding: 12px;
+            }
+
+            .card {
+                padding: 24px 18px;
+            }
+        }
 
        .contact {
     border-top: 1px solid #e2e8f0;
@@ -92,6 +157,48 @@
             Saya senang mempelajari teknologi baru dan mengembangkan
             kemampuan di bidang web development.
         </p>
+
+        <section class="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Proyek</h2>
+            <div class="project-list">
+                <article class="project-card">
+                    <h3>Website Kartu Nama Pribadi</h3>
+                    <p class="project-desc">
+                        Website kartu nama sederhana untuk menampilkan profil pribadi, minat, dan informasi kontak secara responsif.
+                    </p>
+                    <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                        <li class="tech-tag">HTML</li>
+                        <li class="tech-tag">CSS</li>
+                        <li class="tech-tag">Git</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <h3>Latihan Interaksi Web Dasar (Rencana Pembelajaran)</h3>
+                    <p class="project-desc">
+                        Rencana latihan pembuatan interaksi sederhana pada halaman web untuk mempraktikkan dasar pemrograman browser.
+                    </p>
+                    <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                        <li class="tech-tag">HTML</li>
+                        <li class="tech-tag">CSS</li>
+                        <li class="tech-tag">JavaScript</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <h3>Latihan Pemrosesan Data Server (Rencana Pembelajaran)</h3>
+                    <p class="project-desc">
+                        Rencana latihan pemrograman sisi server sederhana untuk mempelajari alur pengolahan data web dasar.
+                    </p>
+                    <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                        <li class="tech-tag">HTML</li>
+                        <li class="tech-tag">PHP</li>
+                        <li class="tech-tag">Git</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
 <div class="contact">
     <p><strong>Kontak</strong></p>
     <p>Email: arya@gmail.com</p>
