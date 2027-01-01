@@ -1,41 +1,24 @@
- fitur/testimoni
-
- main
 name: CI Kartu Nama
 
 on:
   push:
- fitur/testimoni
     branches: [main, fitur/testimoni]
-
-    branches: [main]
- main
   pull_request:
     branches: [main]
 
 permissions:
   contents: read
- fitur/testimoni
   pull-requests: read
 
 jobs:
   gitleaks:
     name: Gitleaks
-
-
-jobs:
-  validate:
-    name: Validasi HTML
- main
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
- fitur/testimoni
         with:
           fetch-depth: 0
-
       - name: Scan secrets
         uses: gitleaks/gitleaks-action@v3
         env:
@@ -43,28 +26,9 @@ jobs:
 
   validate:
     name: Validasi HTML
-
-      - name: Validasi file HTML
-        run: npx --yes html-validate@latest index.html
-
-  gitleaks:
-    name: Gitleaks
- main
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
- fitur/testimoni
-
       - name: Validasi file HTML
         run: npx --yes html-validate@latest index.html
-
-        with:
-          fetch-depth: 0
-
-      - name: Scan secret
-        uses: gitleaks/gitleaks-action@v3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
- main
