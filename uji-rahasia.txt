@@ -1,2 +1,2 @@
 # Token GitHub palsu untuk pengujian Gitleaks
-GITHUB_TOKEN=ghp_0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKL
+GITHUB_TOKEN=ghp_123456789012345678901234567890123456
